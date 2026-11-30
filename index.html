@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SureVriksha Business Services — GeM &amp; Business Registrations, Odisha</title>
+<meta name="description" content="GeM portal registration, company registration, trademark, FSSAI, ISO and Startup India registration support for businesses in Odisha. Done-for-you documentation and filing assistance.">
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #0F9D58;
+    --green-dark: #0B6E3D;
+    --green-deeper: #084d2b;
+    --gold: #D4AF37;
+    --gold-light: #F4E3A3;
+    --gold-dark: #b8930a;
+    --white: #FFFFFF;
+    --off-white: #FAFDF7;
+    --bg: #F8FBF5;
+    --text: #0d1f12;
+    --text-muted: #4a5e4f;
+    --border: #d8e8dc;
+    --border-gold: rgba(212, 175, 55, 0.35);
+    --shadow-sm: 0 2px 12px rgba(11, 110, 61, 0.08);
+    --shadow-md: 0 10px 40px rgba(11, 110, 61, 0.12);
+    --shadow-lg: 0 24px 70px rgba(11, 110, 61, 0.16);
+    --shadow-gold: 0 8px 34px rgba(212, 175, 55, 0.28);
+    --radius: 18px;
+    --radius-sm: 12px;
+    --radius-lg: 24px;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Outfit', system-ui, -apple-system, sans-serif;
+    --transition: 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; overflow-x: hidden; }
+  body {
+    font-family: var(--font-body);
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { cursor: pointer; font-family: var(--font-body); }
+  ::selection { background: rgba(212, 175, 55, 0.28); color: var(--green-deeper); }
+
+  .container { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.78rem 1.65rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    border: 2px solid transparent;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .btn::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -75%;
+    width: 50%;
+    height: 200%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent);
+    transform: skewX(-25deg);
+    transition: 0.7s ease;
+    pointer-events: none;
+  }
+  .btn:hover::after { left: 125%; }
+  .btn-gold {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+    color: var(--green-deeper);
+    font-weight: 700;
+    box-shadow: var(--shadow-gold);
+  }
+  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 42px rgba(212, 175, 55, 0.44); }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+    color: #fff;
+    box-shadow: 0 6px 24px rgba(15, 157, 88, 0.3);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(15, 157, 88, 0.42); }
+  .btn-outline {
+    border-color: var(--border-gold);
+    background: rgba(255,255,255,0.85);
+    color: var(--green-deeper);
+  }
+  .btn-outline:hover { border-color: var(--gold); background: #fff9e6; transform: translateY(-2px); }
+  .btn-whatsapp {
+    background: #25d366;
+    color: #fff;
+    box-shadow: 0 6px 22px rgba(37, 211, 102, 0.35);
+  }
+  .btn-whatsapp:hover { background: #1ebe5d; transform: translateY(-2px); }
+
+  /* Header */
+  .header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border-bottom: 1px solid var(--border);
+    transition: var(--transition);
+  }
+  .header.scrolled {
+    box-shadow: var(--shadow-md), 0 1px 0 rgba(212, 175, 55, 0.2);
+    border-bottom-color: var(--border-gold);
+    background: rgba(255, 255, 255, 0.98);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+    gap: 1.5rem;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.72rem;
+    transition: var(--transition);
+  }
+  .logo:hover { transform: scale(1.02); }
+  .logo-img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 8px rgba(212, 175, 55, 0.35));
+  }
+  .logo-name {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.42rem;
+    font-weight: 700;
+    color: var(--green-dark);
+    line-height: 1.05;
+    letter-spacing: 0.02em;
+  }
+  .logo-sub {
+    display: block;
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-top: 2px;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    list-style: none;
+  }
+  .nav-link {
+    padding: 0.48rem 1rem;
+    border-radius: 50px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    position: relative;
+    transition: var(--transition);
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    right: 50%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--green));
+    border-radius: 2px;
+    transition: var(--transition);
+  }
+  .nav-link:hover { color: var(--green-dark); background: rgba(15, 157, 88, 0.07); }
+  .nav-link:hover::after { left: 22%; right: 22%; }
+  .nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    padding: 8px;
+    background: none;
+    border: none;
+  }
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--green-dark);
+    border-radius: 2px;
+    transition: var(--transition);
+  }
+  .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+  .hamburger.active span:nth-child(2) { opacity: 0; }
+  .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+  .mobile-menu {
+    display: none;
+    background: #fff;
+    border-top: 1px solid var(--border);
+    padding: 1.15rem 1.5rem 1.5rem;
+  }
+  .mobile-menu.open { display: block; }
+  .mobile-menu ul { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+  .mobile-menu .nav-link { display: block; padding: 0.7rem 0.9rem; }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding: 112px 0 74px;
+    background: linear-gradient(155deg, #f8fbf5 0%, #ecf7ef 32%, #fff9e6 65%, #eff8f1 100%);
+    background-size: 260% 260%;
+    animation: heroGradientShift 14s ease infinite;
+  }
+  @keyframes heroGradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  .hero-decor { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+  .hdc { position: absolute; border-radius: 50%; }
+  .hdc-1 {
+    width: 680px; height: 680px;
+    border: 1px solid rgba(212, 175, 55, 0.16);
+    top: -220px; right: -180px;
+    animation: slowSpin 42s linear infinite;
+  }
+  .hdc-2 {
+    width: 480px; height: 480px;
+    border: 1px solid rgba(15, 157, 88, 0.13);
+    top: -120px; right: -80px;
+    animation: slowSpin 30s linear infinite reverse;
+  }
+  .hdc-3 {
+    width: 340px; height: 340px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.13), transparent 70%);
+    top: 8%; right: 6%;
+  }
+  .hdc-4 {
+    width: 420px; height: 420px;
+    background: radial-gradient(circle, rgba(15, 157, 88, 0.1), transparent 70%);
+    bottom: -140px; left: -120px;
+  }
+  .hero-dots {
+    position: absolute;
+    right: 0; top: 0; bottom: 0;
+    width: 52%;
+    background-image: radial-gradient(circle, rgba(212, 175, 55, 0.18) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(to left, rgba(0,0,0,0.35), transparent);
+  }
+  @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 2.75rem;
+    align-items: start;
+    position: relative;
+    z-index: 2;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 1.25rem;
+  }
+  .eyebrow-line { width: 32px; height: 2px; background: var(--gold); border-radius: 2px; }
+  .eyebrow-text {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+  }
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.35rem, 4.3vw, 3.65rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--green-deeper);
+    margin-bottom: 1.15rem;
+  }
+  .hero h1 .gold-accent {
+    background: linear-gradient(135deg, var(--gold-dark) 0%, var(--gold) 50%, var(--green-dark) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-desc {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    max-width: 580px;
+    margin-bottom: 1.5rem;
+  }
+  .hero-checks {
+    list-style: none;
+    display: grid;
+    gap: 0.75rem;
+    margin-bottom: 1.85rem;
+  }
+  .hero-checks li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.72rem;
+    font-size: 0.96rem;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(216, 232, 220, 0.9);
+    border-radius: 12px;
+    padding: 0.72rem 1rem;
+    backdrop-filter: blur(8px);
+    transition: var(--transition);
+  }
+  .hero-checks li:hover {
+    transform: translateX(4px);
+    border-color: var(--border-gold);
+    background: #fff;
+  }
+  .check-badge {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--green), var(--green-dark));
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  .hero-proof {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.9rem;
+    max-width: 540px;
+  }
+  .proof-box {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 0.95rem 1rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+  }
+  .proof-box:hover { border-color: var(--border-gold); transform: translateY(-3px); }
+  .proof-num {
+    font-family: var(--font-display);
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--green-dark);
+    line-height: 1.1;
+  }
+  .proof-label {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-top: 0.2rem;
+  }
+
+  /* Lead Form Card */
+  .form-card {
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid var(--border-gold);
+    border-radius: var(--radius-lg);
+    padding: 1.85rem;
+    box-shadow: var(--shadow-lg), 0 0 0 4px rgba(212, 175, 55, 0.08);
+    position: relative;
+    transition: box-shadow 0.4s ease, transform 0.3s ease;
+  }
+  .form-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 24px; right: 24px;
+    height: 3px;
+    border-radius: 0 0 6px 6px;
+    background: linear-gradient(90deg, var(--green), var(--gold), var(--green-dark));
+  }
+  .form-card.pulse-highlight {
+    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.42), var(--shadow-lg);
+    transform: translateY(-2px);
+  }
+  .form-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.3rem 0.78rem;
+    border-radius: 50px;
+    background: #eef8f1;
+    border: 1px solid var(--border);
+    color: var(--green-dark);
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.65rem;
+  }
+  .pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 0 0 rgba(15, 157, 88, 0.6);
+    animation: dotPulse 1.8s infinite;
+  }
+  @keyframes dotPulse {
+    0% { box-shadow: 0 0 0 0 rgba(15, 157, 88, 0.55); }
+    70% { box-shadow: 0 0 0 8px rgba(15, 157, 88, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(15, 157, 88, 0); }
+  }
+  .form-card h2 {
+    font-family: var(--font-display);
+    font-size: 1.72rem;
+    font-weight: 700;
+    color: var(--green-deeper);
+    line-height: 1.15;
+    margin-bottom: 0.35rem;
+  }
+  .form-sub {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    margin-bottom: 0.9rem;
+  }
+  .service-hint {
+    display: none;
+    margin-bottom: 0.85rem;
+    padding: 0.68rem 0.88rem;
+    border-radius: 10px;
+    background: #fffbeb;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    font-size: 0.82rem;
+    color: var(--green-deeper);
+  }
+  .service-hint.visible { display: block; animation: fadeIn 0.25s ease; }
+  .form-row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+  .field { margin-bottom: 0.82rem; }
+  .field label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--green-deeper);
+    margin-bottom: 0.32rem;
+  }
+  .field input,
+  .field select {
+    width: 100%;
+    padding: 0.72rem 0.92rem;
+    border: 1.5px solid var(--border);
+    border-radius: 11px;
+    font-family: var(--font-body);
+    font-size: 0.93rem;
+    color: var(--text);
+    background: var(--off-white);
+    transition: var(--transition);
+    outline: none;
+  }
+  .field input:focus,
+  .field select:focus {
+    border-color: var(--green);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(15, 157, 88, 0.12);
+  }
+  .submit-btn {
+    width: 100%;
+    margin-top: 0.45rem;
+    padding: 0.95rem 1.4rem;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    box-shadow: 0 8px 26px rgba(15, 157, 88, 0.32);
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 34px rgba(15, 157, 88, 0.42);
+  }
+  .submit-btn:disabled { opacity: 0.72; cursor: wait; }
+  .form-error {
+    display: none;
+    margin-top: 0.7rem;
+    padding: 0.65rem 0.85rem;
+    border-radius: 10px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    font-size: 0.83rem;
+  }
+  .form-error.visible { display: block; }
+  .fine {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 0.8rem;
+    line-height: 1.5;
+  }
+  .fine a { color: var(--green-dark); font-weight: 600; text-decoration: underline; }
+
+  /* Sections */
+  section.band { padding: 72px 0; }
+  section.band-tinted {
+    background: linear-gradient(180deg, var(--bg) 0%, #ffffff 100%);
+    border-top: 1px solid rgba(216, 232, 220, 0.7);
+    border-bottom: 1px solid rgba(216, 232, 220, 0.7);
+  }
+  .sec-head { text-align: center; max-width: 720px; margin: 0 auto 2.5rem; }
+  .gold-divider {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: 0.75rem;
+  }
+  .gold-divider::before,
+  .gold-divider::after {
+    content: '';
+    width: 34px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold));
+  }
+  .gold-divider::after { background: linear-gradient(90deg, var(--gold), transparent); }
+  .gold-divider span {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+  }
+  .sec-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 3.6vw, 2.85rem);
+    font-weight: 700;
+    color: var(--green-deeper);
+    line-height: 1.15;
+    margin-bottom: 0.65rem;
+  }
+  .sec-sub { color: var(--text-muted); font-size: 1rem; }
+
+  /* Interactive Filter + Search Bar */
+  .explorer-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 0.85rem 1rem;
+    background: var(--off-white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+  }
+  .filter-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .pill {
+    padding: 0.5rem 1.05rem;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: var(--transition);
+  }
+  .pill:hover { border-color: var(--gold); color: var(--green-deeper); }
+  .pill.active {
+    background: linear-gradient(135deg, var(--green), var(--green-dark));
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 4px 16px rgba(15, 157, 88, 0.25);
+  }
+  .search-wrap { position: relative; flex: 1 1 230px; max-width: 300px; }
+  .search-wrap input {
+    width: 100%;
+    padding: 0.55rem 0.95rem 0.55rem 2.25rem;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    background: #fff;
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    outline: none;
+    transition: var(--transition);
+  }
+  .search-wrap input:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(15, 157, 88, 0.12); }
+  .search-icon {
+    position: absolute;
+    left: 0.82rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    pointer-events: none;
+  }
+
+  /* Service Cards */
+  .svc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+  .svc-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.45rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+  }
+  .svc-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--green), var(--gold));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+  }
+  .svc-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--border-gold);
+    box-shadow: var(--shadow-md);
+  }
+  .svc-card:hover::before { transform: scaleX(1); }
+  .svc-card.hidden { display: none; }
+  .svc-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.85rem; }
+  .svc-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #eef8f1 0%, #fff8dc 100%);
+    border: 1px solid var(--border-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+  }
+  .svc-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.24rem 0.62rem;
+    border-radius: 50px;
+    background: var(--bg);
+    color: var(--green-dark);
+    border: 1px solid var(--border);
+  }
+  .svc-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.38rem;
+    font-weight: 700;
+    color: var(--green-deeper);
+    margin-bottom: 0.45rem;
+    line-height: 1.2;
+  }
+  .svc-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; }
+  .svc-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding-top: 0.85rem;
+    border-top: 1px dashed var(--border);
+  }
+  .link-btn {
+    background: none;
+    border: none;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--green-dark);
+    padding: 0.3rem 0;
+    transition: var(--transition);
+  }
+  .link-btn:hover { color: var(--gold-dark); }
+  .select-mini {
+    padding: 0.4rem 0.88rem;
+    border-radius: 50px;
+    border: 1px solid var(--border-gold);
+    background: #fff9e6;
+    color: var(--green-deeper);
+    font-size: 0.8rem;
+    font-weight: 700;
+    transition: var(--transition);
+  }
+  .select-mini:hover { background: var(--gold); color: var(--green-deeper); transform: translateY(-1px); }
+
+  /* Steps Timeline */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+  .step-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    position: relative;
+  }
+  .step-card:hover { transform: translateY(-5px); border-color: var(--border-gold); box-shadow: var(--shadow-md); }
+  .step-num {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+    color: var(--green-deeper);
+    font-weight: 800;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow-gold);
+  }
+  .step-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    color: var(--green-deeper);
+    margin-bottom: 0.45rem;
+  }
+  .step-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+  /* Interactive Document Readiness Checklist */
+  .docs-shell {
+    background: #fff;
+    border: 1px solid var(--border-gold);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+  }
+  .docs-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .doc-tab {
+    padding: 0.52rem 1rem;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    background: var(--off-white);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: var(--transition);
+  }
+  .doc-tab.active {
+    background: var(--green-deeper);
+    color: var(--gold-light);
+    border-color: var(--green-deeper);
+  }
+  .docs-progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--green-dark);
+  }
+  .progress-track {
+    flex: 1;
+    height: 8px;
+    border-radius: 50px;
+    background: #e7f1ea;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--green), var(--gold));
+    border-radius: 50px;
+    transition: width 0.3s ease;
+  }
+  .docs-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    list-style: none;
+  }
+  .doc-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.82rem 1rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--off-white);
+    cursor: pointer;
+    transition: var(--transition);
+    user-select: none;
+  }
+  .doc-item:hover { border-color: var(--gold); background: #fff; }
+  .doc-item.checked { background: #eef9f2; border-color: var(--green); }
+  .doc-item input { accent-color: var(--green-dark); width: 18px; height: 18px; cursor: pointer; }
+  .doc-item span { font-size: 0.92rem; color: var(--text); }
+
+  /* FAQ Accordion */
+  .faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 0.85rem; }
+  .faq-item {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: var(--transition);
+  }
+  .faq-item.open { border-color: var(--border-gold); box-shadow: var(--shadow-sm); }
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 1.15rem 1.35rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green-deeper);
+  }
+  .faq-plus {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--green-dark);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+  .faq-item.open .faq-plus {
+    transform: rotate(45deg);
+    background: var(--gold-light);
+    color: var(--green-deeper);
+  }
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+  }
+  .faq-a-inner {
+    padding: 0 1.35rem 1.2rem;
+    font-size: 0.94rem;
+    color: var(--text-muted);
+    line-height: 1.65;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    background: linear-gradient(135deg, var(--green-deeper) 0%, var(--green-dark) 58%, #0f683b 100%);
+    color: #fff;
+    border-radius: var(--radius-lg);
+    padding: 2.6rem 2.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    box-shadow: var(--shadow-lg);
+  }
+  .cta-banner h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 3vw, 2.35rem);
+    color: #fff;
+    margin-bottom: 0.35rem;
+  }
+  .cta-banner p { color: rgba(255, 255, 255, 0.85); max-width: 560px; font-size: 0.96rem; }
+  .cta-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+  /* Footer */
+  footer {
+    background: var(--green-deeper);
+    color: #dbe7dc;
+    padding: 3rem 0 2.2rem;
+    margin-top: 2rem;
+    border-top: 3px solid var(--gold);
+  }
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+  .footer-brand { display: flex; align-items: center; gap: 0.85rem; }
+  .footer-brand img { width: 44px; height: 44px; object-fit: contain; }
+  .footer-brand strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    color: #fff;
+  }
+  .footer-meta { font-size: 0.88rem; color: #cde0cf; line-height: 1.7; }
+  footer a { color: var(--gold-light); font-weight: 500; }
+  footer a:hover { text-decoration: underline; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(8, 35, 20, 0.62);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  .modal-backdrop.open { display: flex; animation: fadeIn 0.22s ease; }
+  .modal-box {
+    background: #fff;
+    border-radius: 22px;
+    border: 1px solid var(--border-gold);
+    max-width: 640px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 28px 90px rgba(0, 0, 0, 0.28);
+  }
+  .modal-head {
+    padding: 1.4rem 1.6rem;
+    background: linear-gradient(135deg, var(--green-deeper), var(--green-dark));
+    color: #fff;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .modal-head h3 {
+    font-family: var(--font-display);
+    font-size: 1.7rem;
+    line-height: 1.15;
+    margin-top: 0.25rem;
+  }
+  .modal-cat {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  .modal-close {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.28);
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+  .modal-body { padding: 1.5rem 1.6rem; display: grid; gap: 1.15rem; }
+  .modal-callout {
+    background: var(--bg);
+    border-left: 3px solid var(--gold);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    font-size: 0.94rem;
+    color: var(--text);
+  }
+  .modal-info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .modal-info-card {
+    background: var(--off-white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.85rem;
+  }
+  .modal-info-card small {
+    display: block;
+    font-size: 0.73rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 0.25rem;
+  }
+  .modal-info-card strong { font-size: 0.92rem; color: var(--green-deeper); }
+  .modal-body h4 { font-size: 0.95rem; color: var(--green-deeper); margin-bottom: 0.5rem; }
+  .modal-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .modal-chip {
+    font-size: 0.82rem;
+    padding: 0.35rem 0.72rem;
+    border-radius: 50px;
+    background: #eef8f1;
+    border: 1px solid var(--border);
+    color: var(--green-deeper);
+  }
+  .modal-foot {
+    padding: 1.15rem 1.6rem 1.45rem;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    justify-content: flex-end;
+  }
+
+  /* Floating WhatsApp */
+  .wa-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 990;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25d366;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.45);
+    transition: var(--transition);
+  }
+  .wa-float:hover { transform: scale(1.08) translateY(-2px); }
+  .wa-tooltip {
+    position: absolute;
+    right: 68px;
+    background: var(--green-deeper);
+    color: #fff;
+    padding: 0.42rem 0.85rem;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: var(--shadow-sm);
+    opacity: 0;
+    pointer-events: none;
+    transition: var(--transition);
+  }
+  .wa-float:hover .wa-tooltip { opacity: 1; }
+
+  /* Scroll Reveal */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .steps-grid { grid-template-columns: repeat(2, 1fr); }
+    .nav-links, .nav-actions .btn-outline { display: none; }
+    .hamburger { display: flex; }
+  }
+  @media (max-width: 640px) {
+    .hero { padding: 98px 0 56px; }
+    .form-row-2, .docs-list, .steps-grid, .modal-info-grid { grid-template-columns: 1fr; }
+    .hero-proof { grid-template-columns: repeat(3, 1fr); gap: 0.55rem; }
+    .proof-num { font-size: 1.45rem; }
+    .nav-actions .btn-gold { padding: 0.55rem 0.95rem; font-size: 0.82rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a href="#top" class="logo">
+        <img src="logo.png" alt="SureVriksha Logo" class="logo-img" width="48" height="48">
+        <div>
+          <span class="logo-name">SureVriksha</span>
+          <span class="logo-sub">Business Services</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+        <li><a class="nav-link" href="#documents">Documents</a></li>
+        <li><a class="nav-link" href="#faq">FAQs</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="#lead-form">Free Consultation</a>
+        <a class="btn btn-gold" href="tel:+919583425025">📞 +91 95834 25025</a>
+        <button type="button" class="hamburger" id="burger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a class="nav-link" href="#services">Services</a></li>
+      <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+      <li><a class="nav-link" href="#documents">Documents</a></li>
+      <li><a class="nav-link" href="#faq">FAQs</a></li>
+      <li><a class="nav-link" href="#lead-form">Request a Callback</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-decor" aria-hidden="true">
+      <div class="hdc hdc-1"></div>
+      <div class="hdc hdc-2"></div>
+      <div class="hdc hdc-3"></div>
+      <div class="hdc hdc-4"></div>
+      <div class="hero-dots"></div>
+    </div>
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">Bhubaneswar &amp; Across Odisha · Dedicated Filing Desk</span>
+          </div>
+          <h1>Register Your Business on the <span class="gold-accent">GeM Portal</span> — and Get Your Registrations Done Right</h1>
+          <p class="hero-desc">SureVriksha Business Services helps Odisha businesses complete GeM seller registration, company registration, trademark, FSSAI, ISO and other registrations — with document support at every step, so you can start selling and operating without delays.</p>
+          <ul class="hero-checks">
+            <li><span class="check-badge">✓</span><span>Complete GeM seller registration with profile and catalogue setup support</span></li>
+            <li><span class="check-badge">✓</span><span>Document checking before filing — fewer rejections and rework</span></li>
+            <li><span class="check-badge">✓</span><span>One team for all your registrations, based in Bhubaneswar</span></li>
+          </ul>
+          <div class="hero-proof">
+            <div class="proof-box">
+              <div class="proof-num" data-count="8" data-suffix="+">0</div>
+              <div class="proof-label">Registration Services</div>
+            </div>
+            <div class="proof-box">
+              <div class="proof-num" data-count="100" data-suffix="%">0</div>
+              <div class="proof-label">Online Coordination</div>
+            </div>
+            <div class="proof-box">
+              <div class="proof-num" data-count="1" data-suffix=" Day">0</div>
+              <div class="proof-label">Callback Response</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" id="lead-form">
+          <div class="form-badge"><span class="pulse-dot"></span>Free Registration Consultation</div>
+          <h2>Get a Free Registration Consultation</h2>
+          <p class="form-sub">Share your requirement below — we confirm eligibility, document checklist and timelines on call or WhatsApp.</p>
+          <div class="service-hint" id="serviceHint" aria-live="polite"></div>
+
+          <form id="leadForm" action="https://script.google.com/macros/s/AKfycbyNGXbhOEdHh4CkF9GRJQcyKxpQ9GMOlr9IZmt6Xa3sgPYDEEkXyYS7BsvaVfREy5k3/exec" method="post">
+            <div class="field">
+              <label for="service">Which service do you need?</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>GeM Registration</option>
+                <option>Company Registration</option>
+                <option>Trademark Registration</option>
+                <option>FSSAI Licence</option>
+                <option>ISO Certification</option>
+                <option>Startup India / DPIIT Recognition</option>
+                <option>PF / ESIC Registration</option>
+                <option>OEM / Vendor Registration</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="btype">Your business type</label>
+              <select id="btype" name="business_type" required>
+                <option value="">Select business type</option>
+                <option>Proprietorship</option>
+                <option>Partnership</option>
+                <option>Private Limited Company</option>
+                <option>LLP</option>
+                <option>Not started yet</option>
+              </select>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" required autocomplete="name" placeholder="Full name">
+              </div>
+              <div class="field">
+                <label for="mobile">Mobile number (WhatsApp)</label>
+                <input id="mobile" name="mobile" type="tel" required pattern="[0-9+ -]{10,15}" autocomplete="tel" placeholder="10-digit mobile">
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" required autocomplete="address-level2" placeholder="e.g. Bhubaneswar">
+              </div>
+              <div class="field">
+                <label for="email">Email (optional)</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com">
+              </div>
+            </div>
+            <button type="submit" class="submit-btn" id="submitBtn">Request a Callback →</button>
+            <div class="form-error" id="formError" role="alert"></div>
+            <p class="fine">We respond on WhatsApp or call within one working day. Your details are used only to respond to this enquiry — see our <a href="privacy.html">Privacy Policy</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="services">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="gold-divider"><span>Interactive Service Explorer</span></div>
+        <h2 class="sec-title">Our Registration Services</h2>
+        <p class="sec-sub">Filter or click any registration below to inspect timelines, included checkpoints, and required documents — or select it straight into the consultation form.</p>
+      </div>
+
+      <div class="explorer-controls reveal">
+        <div class="filter-pills" role="tablist" aria-label="Filter registration services">
+          <button type="button" class="pill active" data-filter="all">All (8)</button>
+          <button type="button" class="pill" data-filter="portal">GeM &amp; Vendor</button>
+          <button type="button" class="pill" data-filter="entity">Company &amp; Startup</button>
+          <button type="button" class="pill" data-filter="licences">Brand, Licences &amp; Quality</button>
+        </div>
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="svcSearch" placeholder="Search GeM, FSSAI, ISO, Trademark..." aria-label="Search registration services">
+        </div>
+      </div>
+
+      <div class="svc-grid" id="svcGrid">
+        <article class="svc-card reveal" data-cat="portal" data-key="GeM Registration">
+          <div>
+            <div class="svc-top"><div class="svc-icon">🏛️</div><span class="svc-tag">Portal &amp; Vendor</span></div>
+            <h3>GeM Portal Registration</h3>
+            <p>Seller registration on the Government e-Marketplace, with profile setup and catalogue listing support so you can receive government orders.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="GeM Registration">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="GeM Registration">Select</button>
+          </div>
+        </article>
+
+        <article class="svc-card reveal" data-cat="entity" data-key="Company Registration">
+          <div>
+            <div class="svc-top"><div class="svc-icon">🏢</div><span class="svc-tag">Company Setup</span></div>
+            <h3>Company Registration</h3>
+            <p>Private limited company, LLP and proprietorship setup with name approval, incorporation documents and opening formalities.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="Company Registration">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="Company Registration">Select</button>
+          </div>
+        </article>
+
+        <article class="svc-card reveal" data-cat="licences" data-key="Trademark Registration">
+          <div>
+            <div class="svc-top"><div class="svc-icon">®️</div><span class="svc-tag">Brand Protection</span></div>
+            <h3>Trademark Registration</h3>
+            <p>Protect your brand name and logo — search, application filing and replies handled for you.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="Trademark Registration">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="Trademark Registration">Select</button>
+          </div>
+        </article>
+
+        <article class="svc-card reveal" data-cat="licences" data-key="FSSAI Licence">
+          <div>
+            <div class="svc-top"><div class="svc-icon">🍽️</div><span class="svc-tag">Food Licence</span></div>
+            <h3>FSSAI Licence</h3>
+            <p>Food licence registration and renewal for restaurants, cloud kitchens, caterers and food manufacturers.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="FSSAI Licence">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="FSSAI Licence">Select</button>
+          </div>
+        </article>
+
+        <article class="svc-card reveal" data-cat="licences" data-key="ISO Certification">
+          <div>
+            <div class="svc-top"><div class="svc-icon">🏅</div><span class="svc-tag">Quality Standard</span></div>
+            <h3>ISO Certification</h3>
+            <p>ISO 9001 and related certification support, from documentation to audit coordination.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="ISO Certification">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="ISO Certification">Select</button>
+          </div>
+        </article>
+
+        <article class="svc-card reveal" data-cat="entity" data-key="Startup India / DPIIT Recognition">
+          <div>
+            <div class="svc-top"><div class="svc-icon">🚀</div><span class="svc-tag">Startup India</span></div>
+            <h3>Startup India / DPIIT</h3>
+            <p>DPIIT recognition applications for eligible startups, with document preparation support.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="Startup India / DPIIT Recognition">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="Startup India / DPIIT Recognition">Select</button>
+          </div>
+        </article>
+
+        <article class="svc-card reveal" data-cat="entity" data-key="PF / ESIC Registration">
+          <div>
+            <div class="svc-top"><div class="svc-icon">👥</div><span class="svc-tag">Employer Desk</span></div>
+            <h3>PF / ESIC Registration</h3>
+            <p>Employer registration for Provident Fund and ESIC so your team onboarding stays compliant.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="PF / ESIC Registration">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="PF / ESIC Registration">Select</button>
+          </div>
+        </article>
+
+        <article class="svc-card reveal" data-cat="portal" data-key="OEM / Vendor Registration">
+          <div>
+            <div class="svc-top"><div class="svc-icon">📦</div><span class="svc-tag">Portal &amp; Vendor</span></div>
+            <h3>OEM / Vendor Registration</h3>
+            <p>OEM and vendor onboarding support for portals and large buyers.</p>
+          </div>
+          <div class="svc-actions">
+            <button type="button" class="link-btn" data-modal="OEM / Vendor Registration">View Details &amp; Docs →</button>
+            <button type="button" class="select-mini" data-pick="OEM / Vendor Registration">Select</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-tinted" id="how-it-works">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="gold-divider"><span>Simple 4-Step Process</span></div>
+        <h2 class="sec-title">How It Works</h2>
+        <p class="sec-sub">Clear checkpoints from first consultation to final certificate delivery — coordinated online across Odisha.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-num">1</div>
+          <h3>Free consultation</h3>
+          <p>Tell us the service you need on the form or call — we confirm eligibility and the exact document list.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">2</div>
+          <h3>Document collection</h3>
+          <p>Share your documents on WhatsApp or email. We check every document before filing.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">3</div>
+          <h3>Filing &amp; follow-up</h3>
+          <p>We file your application and follow up with the department or portal until it is approved.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">4</div>
+          <h3>Delivery &amp; next steps</h3>
+          <p>You receive your registration certificate and a simple guide to what to do next.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="documents">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="gold-divider"><span>Readiness Checker</span></div>
+        <h2 class="sec-title">Documents Usually Needed</h2>
+        <p class="sec-sub">Switch tabs and tick off what you already have handy — exact documents vary by service and we confirm your full list on the free consultation call.</p>
+      </div>
+
+      <div class="docs-shell reveal">
+        <div class="docs-tabs" role="tablist" aria-label="Document checklists by registration">
+          <button type="button" class="doc-tab active" data-docset="general">General &amp; GeM</button>
+          <button type="button" class="doc-tab" data-docset="company">Company / LLP</button>
+          <button type="button" class="doc-tab" data-docset="trademark">Trademark</button>
+          <button type="button" class="doc-tab" data-docset="fssai">FSSAI &amp; ISO</button>
+          <button type="button" class="doc-tab" data-docset="employer">Startup / PF / OEM</button>
+        </div>
+        <div class="docs-progress">
+          <span id="docCounter">0 of 6 documents checked</span>
+          <div class="progress-track"><div class="progress-fill" id="docBar"></div></div>
+        </div>
+        <ul class="docs-list" id="docsList"></ul>
+        <p class="fine" style="margin-top:1.1rem">Exact documents vary by service — we confirm your full list on the free consultation call.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-tinted" id="faq">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="gold-divider"><span>Quick Answers</span></div>
+        <h2 class="sec-title">Common Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>How long does GeM registration take?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">With all documents ready, a GeM seller profile is usually created within a few working days. Catalogue listing and OEM approval can take longer depending on the category.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Can you register my company if I am outside Bhubaneswar?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes. Registrations are completed online — we serve businesses across Odisha and can coordinate everything over call and WhatsApp.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>What do you charge?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Charges depend on the service and your business type. We confirm the complete charge on the free consultation call before any filing begins — no hidden costs.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Do you also help after registration?</span>
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes — we help with renewals, catalogue updates and the next registrations your business needs as it grows.</div></div>
+        </div>
+      </div>
+
+      <div class="cta-banner reveal" style="margin-top:3rem">
+        <div>
+          <h2>Ready to start your business registration?</h2>
+          <p>Talk directly with the SureVriksha Business Services team in Bhubaneswar for document checking, filing support and clear next steps.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="#lead-form" class="btn btn-gold">Request a Callback →</a>
+          <a href="tel:+919583425025" class="btn btn-whatsapp">📞 Call +91 95834 25025</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="SureVriksha Logo" width="44" height="44">
+        <div>
+          <strong>SureVriksha Business Services</strong>
+          <div class="footer-meta">Kalinga Vihar, Bhubaneswar, Odisha 751019</div>
+        </div>
+      </div>
+      <div class="footer-meta">
+        📞 <a href="tel:+919583425025">+91 95834 25025</a> · ✉️ <a href="mailto:surevriksha@gmail.com">surevriksha@gmail.com</a> · <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <div class="modal-cat" id="modalCat"></div>
+        <h3 id="modalTitle"></h3>
+      </div>
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close details">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-callout" id="modalSummary"></div>
+      <div class="modal-info-grid">
+        <div class="modal-info-card"><small>Best Suited For</small><strong id="modalFor"></strong></div>
+        <div class="modal-info-card"><small>Typical Processing</small><strong id="modalTime"></strong></div>
+      </div>
+      <div>
+        <h4>Included Support</h4>
+        <div class="modal-chips" id="modalPoints"></div>
+      </div>
+      <div>
+        <h4>Key Documents Checked</h4>
+        <div class="modal-chips" id="modalDocs"></div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <a id="modalWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">💬 Ask on WhatsApp</a>
+      <button type="button" class="btn btn-gold" id="modalSelectBtn">Select Service &amp; Request Callback →</button>
+    </div>
+  </div>
+</div>
+
+<a href="https://wa.me/919583425025?text=Hello%20SureVriksha%20Business%20Services!%20I%20would%20like%20help%20with%20a%20business%20registration." class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.029 18.88a7.929 7.929 0 01-3.794-.968l-4.208 1.105 1.127-4.115A7.929 7.929 0 014.07 12c0-4.386 3.573-7.951 7.959-7.951 4.386 0 7.951 3.565 7.951 7.951 0 4.386-3.565 7.88-7.951 7.88z"/>
+  </svg>
+  <span class="wa-tooltip">WhatsApp Registration Desk</span>
+</a>
+
+<script>
+(function () {
+  var SERVICE_DATA = {
+    'GeM Registration': {
+      cat: 'Portal & Vendor',
+      summary: 'Complete Government e-Marketplace (GeM) seller onboarding, profile verification, bank verification and product or service catalogue publishing.',
+      forWhom: 'Manufacturers, traders, service providers & MSMEs',
+      time: 'Few working days (profile setup)',
+      points: ['Seller Account Setup', 'Profile & Bank Verification', 'Catalogue Listing Support', 'Category & Order Guidance'],
+      docs: ['Business / Proprietor PAN', 'Aadhaar Card', 'Cancelled Cheque / Bank Details', 'Product or Service Catalogue Details'],
+      hint: 'Tip: Keep PAN, Aadhaar, bank details and your product/service list handy for quick GeM profile setup.'
+    },
+    'Company Registration': {
+      cat: 'Company Setup',
+      summary: 'End-to-end Private Limited Company, LLP or Proprietorship setup including name reservation, incorporation filing and opening formalities.',
+      forWhom: 'New founders, partnerships & growing businesses',
+      time: '7 to 12 working days (entity dependent)',
+      points: ['Name Availability Check', 'DIN & DSC Coordination', 'Incorporation Filing', 'Opening Formalities Guide'],
+      docs: ['Director / Proprietor PAN & Aadhaar', 'Passport Photos', 'Address Proof (Electricity Bill / Rent Agreement)', 'Registered Office NOC'],
+      hint: 'Tip: Share 2–3 preferred business names on our consultation call so we can check availability right away.'
+    },
+    'Trademark Registration': {
+      cat: 'Brand Protection',
+      summary: 'Comprehensive class search, TM application filing and follow-up replies to protect your brand name, wordmark or logo.',
+      forWhom: 'Businesses, D2C brands, food brands & agencies',
+      time: 'Application number typically issued in 1–2 working days',
+      points: ['Brand & Class Search', 'TM Application Filing', 'Status Tracking', 'Examination Reply Support'],
+      docs: ['Applicant PAN & Aadhaar', 'Brand Name / Logo Artwork', 'Business Proof / Udyam Certificate', 'Signed Authorisation Form'],
+      hint: 'Tip: We run a trademark class check before filing to reduce objection risk.'
+    },
+    'FSSAI Licence': {
+      cat: 'Food Licence',
+      summary: 'Basic registration, State or Central FSSAI licence application and renewal for food businesses across Odisha.',
+      forWhom: 'Restaurants, cloud kitchens, caterers, retailers & food makers',
+      time: '3 to 15 working days (category dependent)',
+      points: ['Category Eligibility Check', 'New Application Filing', 'Renewal & Modification', 'Premises Document Verification'],
+      docs: ['Owner PAN & Aadhaar', 'Passport Photograph', 'Premises Address Proof', 'Food Category List'],
+      hint: 'Tip: We confirm whether Basic, State or Central FSSAI fits your outlet before filing.'
+    },
+    'ISO Certification': {
+      cat: 'Quality Standard',
+      summary: 'ISO 9001 and related management certification coordination — from gap documentation to audit completion and certificate delivery.',
+      forWhom: 'Suppliers, manufacturers, tender participants & service firms',
+      time: '5 to 10 working days',
+      points: ['Standard Selection (ISO 9001 etc.)', 'Documentation Prep', 'Audit Coordination', 'Certificate Delivery'],
+      docs: ['Business Registration Proof', 'PAN & Address Proof', 'Scope of Products / Services', 'Letterhead / Company Details'],
+      hint: 'Tip: ISO 9001 strengthens buyer confidence and helps meet portal/tender requirements.'
+    },
+    'Startup India / DPIIT Recognition': {
+      cat: 'Startup Recognition',
+      summary: 'DPIIT startup recognition application support, pitch brief review and eligibility document compilation for eligible Indian entities.',
+      forWhom: 'Private Limited Companies, LLPs & Registered Partnerships',
+      time: '5 to 10 working days',
+      points: ['Eligibility Verification', 'Innovation Brief Drafting Support', 'DPIIT Portal Filing', 'Certificate Download'],
+      docs: ['Certificate of Incorporation', 'Entity PAN', 'Director / Partner Details', 'Brief Overview of Product / Innovation'],
+      hint: 'Tip: DPIIT recognition requires a Private Limited, LLP or Registered Partnership entity.'
+    },
+    'PF / ESIC Registration': {
+      cat: 'Employer Desk',
+      summary: 'Employer EPFO (Provident Fund) and ESIC portal registration so staff onboarding and monthly compliance stay smooth.',
+      forWhom: 'Growing teams, contractors & establishments',
+      time: '3 to 7 working days',
+      points: ['Employer Code Generation', 'Document Pre-Verification', 'Portal Login Handover', 'Onboarding Guidance'],
+      docs: ['Entity PAN & Incorporation Proof', 'Director / Proprietor Aadhaar & PAN', 'Bank Account Proof', 'Address Proof & Employee Details'],
+      hint: 'Tip: Essential for many institutional contracts and growing teams across Odisha.'
+    },
+    'OEM / Vendor Registration': {
+      cat: 'Portal & Vendor',
+      summary: 'OEM panel onboarding and vendor assessment documentation support for GeM and large institutional buyers.',
+      forWhom: 'Original equipment makers, brand owners & verified vendors',
+      time: 'Depends on portal assessment schedule',
+      points: ['OEM Panel Eligibility Check', 'Brand & Quality Docs Prep', 'Portal Submission', 'Query Follow-Up'],
+      docs: ['Business PAN & Registration Proof', 'Trademark / Brand Ownership Proof', 'Factory / Quality Details', 'Product Specifications'],
+      hint: 'Tip: Having your trademark or brand authorisation ready speeds up OEM panel onboarding.'
+    }
+  };
+
+  var DOC_SETS = {
+    general: [
+      'PAN card of the business / proprietor',
+      'Aadhaar card of proprietor / directors',
+      'Business address proof (electricity bill / rent agreement)',
+      'Cancelled cheque or bank statement',
+      'Passport-size photograph',
+      'For GeM: product / service details for catalogue listing'
+    ],
+    company: [
+      'PAN & Aadhaar of all proposed directors / partners',
+      'Passport-size photographs of directors / partners',
+      '2 to 3 preferred company / LLP names',
+      'Latest electricity or utility bill of office address',
+      'Rent agreement & owner NOC (if rented premises)',
+      'Active mobile number & email for OTP verification'
+    ],
+    trademark: [
+      'Applicant PAN & Aadhaar card',
+      'Brand name wordmark or high-resolution logo',
+      'Description of goods or services offered',
+      'Udyam / MSME or incorporation certificate (if available)',
+      'User affidavit (if brand is already in use)',
+      'Signed authorisation letter for filing'
+    ],
+    fssai: [
+      'Proprietor / partner / director PAN & Aadhaar',
+      'Passport-size photograph of applicant',
+      'Premises proof (electricity bill / rent agreement)',
+      'List of food products handled or manufactured',
+      'For ISO: business scope & registration proof',
+      'Active email & mobile for portal verification'
+    ],
+    employer: [
+      'Certificate of incorporation / business registration proof',
+      'Entity PAN & cancelled cheque / bank proof',
+      'Director / proprietor KYC (PAN & Aadhaar)',
+      'Office or factory address proof',
+      'For DPIIT: brief overview of product or innovation',
+      'For OEM: trademark / brand proof & product specifications'
+    ]
+  };
+
+  // Sticky header shadow
+  var header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', function () {
+    header.classList.toggle('scrolled', window.scrollY > 24);
+  }, { passive: true });
+
+  // Mobile menu
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function () {
+    var open = mobileMenu.classList.toggle('open');
+    burger.classList.toggle('active', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      mobileMenu.classList.remove('open');
+      burger.classList.remove('active');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Scroll reveal + Hero stat counter animation
+  var revealObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { revealObs.observe(el); });
+
+  var countObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      var el = entry.target;
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.getAttribute('data-suffix') || '';
+      var current = 0;
+      var step = Math.max(1, Math.ceil(target / 28));
+      var timer = setInterval(function () {
+        current = Math.min(current + step, target);
+        el.textContent = current + suffix;
+        if (current >= target) clearInterval(timer);
+      }, 28);
+      countObs.unobserve(el);
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('[data-count]').forEach(function (el) { countObs.observe(el); });
+
+  // Service filter & search
+  var activeFilter = 'all';
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.svc-card'));
+  var searchInput = document.getElementById('svcSearch');
+
+  function applyFilter() {
+    var q = (searchInput.value || '').toLowerCase().trim();
+    cards.forEach(function (card) {
+      var catMatch = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var textMatch = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      card.classList.toggle('hidden', !(catMatch && textMatch));
+    });
+  }
+
+  document.querySelectorAll('.pill').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.pill').forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Select service into lead form
+  var serviceSelect = document.getElementById('service');
+  var serviceHint = document.getElementById('serviceHint');
+  var leadCard = document.getElementById('lead-form');
+
+  function updateServiceHint(val) {
+    if (val && SERVICE_DATA[val]) {
+      serviceHint.textContent = SERVICE_DATA[val].hint;
+      serviceHint.classList.add('visible');
+    } else {
+      serviceHint.textContent = '';
+      serviceHint.classList.remove('visible');
+    }
+  }
+  serviceSelect.addEventListener('change', function () { updateServiceHint(serviceSelect.value); });
+
+  function pickService(name) {
+    serviceSelect.value = name;
+    updateServiceHint(name);
+    leadCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    leadCard.classList.add('pulse-highlight');
+    setTimeout(function () { leadCard.classList.remove('pulse-highlight'); }, 1500);
+    setTimeout(function () { document.getElementById('btype').focus(); }, 550);
+  }
+
+  document.querySelectorAll('[data-pick]').forEach(function (btn) {
+    btn.addEventListener('click', function () { pickService(btn.getAttribute('data-pick')); });
+  });
+
+  // Service detail modal
+  var modal = document.getElementById('serviceModal');
+  var activeModalKey = '';
+
+  function openModal(key) {
+    var info = SERVICE_DATA[key];
+    if (!info) return;
+    activeModalKey = key;
+    document.getElementById('modalCat').textContent = info.cat;
+    document.getElementById('modalTitle').textContent = key;
+    document.getElementById('modalSummary').textContent = info.summary;
+    document.getElementById('modalFor').textContent = info.forWhom;
+    document.getElementById('modalTime').textContent = info.time;
+
+    var pointsEl = document.getElementById('modalPoints');
+    pointsEl.innerHTML = '';
+    info.points.forEach(function (p) {
+      var s = document.createElement('span');
+      s.className = 'modal-chip';
+      s.textContent = '✓ ' + p;
+      pointsEl.appendChild(s);
+    });
+
+    var docsEl = document.getElementById('modalDocs');
+    docsEl.innerHTML = '';
+    info.docs.forEach(function (d) {
+      var s = document.createElement('span');
+      s.className = 'modal-chip';
+      s.textContent = '📄 ' + d;
+      docsEl.appendChild(s);
+    });
+
+    var waMsg = encodeURIComponent('Hello SureVriksha Business Services, I would like information on ' + key + '.');
+    document.getElementById('modalWa').href = 'https://wa.me/919583425025?text=' + waMsg;
+
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-modal]').forEach(function (btn) {
+    btn.addEventListener('click', function () { openModal(btn.getAttribute('data-modal')); });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.getElementById('modalSelectBtn').addEventListener('click', function () {
+    var chosen = activeModalKey;
+    closeModal();
+    if (chosen) pickService(chosen);
+  });
+
+  // Interactive document checklist
+  var docsList = document.getElementById('docsList');
+  var docCounter = document.getElementById('docCounter');
+  var docBar = document.getElementById('docBar');
+
+  function updateDocProgress() {
+    var boxes = docsList.querySelectorAll('input[type="checkbox"]');
+    var checked = 0;
+    boxes.forEach(function (b) {
+      var li = b.closest('.doc-item');
+      if (b.checked) { checked++; li.classList.add('checked'); }
+      else { li.classList.remove('checked'); }
+    });
+    var total = boxes.length || 1;
+    docCounter.textContent = checked + ' of ' + total + ' documents ready';
+    docBar.style.width = Math.round((checked / total) * 100) + '%';
+  }
+
+  function renderDocSet(key) {
+    var items = DOC_SETS[key] || DOC_SETS.general;
+    docsList.innerHTML = '';
+    items.forEach(function (text) {
+      var li = document.createElement('li');
+      var label = document.createElement('label');
+      label.className = 'doc-item';
+      var cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.addEventListener('change', updateDocProgress);
+      var span = document.createElement('span');
+      span.textContent = text;
+      label.appendChild(cb);
+      label.appendChild(span);
+      li.appendChild(label);
+      docsList.appendChild(li);
+    });
+    updateDocProgress();
+  }
+
+  document.querySelectorAll('.doc-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.doc-tab').forEach(function (t) { t.classList.remove('active'); });
+      tab.classList.add('active');
+      renderDocSet(tab.getAttribute('data-docset'));
+    });
+  });
+  renderDocSet('general');
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function (it) {
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        it.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        var panel = item.querySelector('.faq-a');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Real lead form submission handler
+  var form = document.getElementById('leadForm');
+  var submitBtn = document.getElementById('submitBtn');
+  var formError = document.getElementById('formError');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    formError.classList.remove('visible');
+    formError.textContent = '';
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Submitting your enquiry...';
+
+    var payload = {
+      service: form.service.value.trim(),
+      business_type: form.business_type.value.trim(),
+      name: form.name.value.trim(),
+      mobile: form.mobile.value.trim(),
+      city: form.city.value.trim(),
+      email: form.email.value.trim(),
+      timestamp: new Date().toISOString()
+    };
+
+    fetch(form.action, {
+      method: 'POST',
+      body: JSON.stringify(payload)
+    })
+    .then(function (res) {
+      if (!res.ok) throw new Error('Request failed');
+      return res.json().catch(function () { return { ok: true }; });
+    })
+    .then(function (data) {
+      if (data && data.ok === false) {
+        throw new Error(data.error || 'Could not save enquiry');
+      }
+      window.location.href = 'thank-you.html';
+    })
+    .catch(function () {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Request a Callback →';
+      formError.textContent = 'Could not submit right now. Please try again or call +91 95834 25025.';
+      formError.classList.add('visible');
+    });
+  });
+})();
+</script>
+</body>
+</html>

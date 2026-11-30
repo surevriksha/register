@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You — SureVriksha Business Services</title>
+<!-- DEPLOY NOTE: this page is the Google Ads conversion point. Paste the Google Ads
+     conversion tag (gtag event snippet for the "SureVriksha Lead" conversion action)
+     in this head section before launch, and set the campaign's final URL to the
+     lead form on index.html. A form submission counts as a lead only when it
+     reaches this page. -->
+<!-- GOOGLE ADS CONVERSION SNIPPET GOES HERE -->
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #0F9D58;
+    --green-dark: #0B6E3D;
+    --green-deeper: #084d2b;
+    --gold: #D4AF37;
+    --gold-dark: #b8930a;
+    --text: #0d1f12;
+    --text-muted: #4a5e4f;
+    --border: #d8e8dc;
+    --border-gold: rgba(212, 175, 55, 0.4);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Outfit', system-ui, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background: linear-gradient(155deg, #f8fbf5 0%, #ecf7ef 38%, #fff9e6 72%, #eff8f1 100%);
+    color: var(--text);
+  }
+  .card {
+    max-width: 600px;
+    width: 100%;
+    background: #fff;
+    border: 1px solid var(--border-gold);
+    border-radius: 26px;
+    padding: 2.75rem 2.2rem;
+    text-align: center;
+    box-shadow: 0 24px 70px rgba(11, 110, 61, 0.14);
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--green), var(--gold), var(--green-dark));
+  }
+  .brand-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 1.35rem;
+  }
+  .brand-row img { width: 36px; height: 36px; object-fit: contain; }
+  .brand-row span {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--green-dark);
+  }
+  .check-circle {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 1.25rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(15, 157, 88, 0.32);
+    animation: popIn 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  @keyframes popIn { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2.1rem, 4.5vw, 2.8rem);
+    color: var(--green-deeper);
+    margin-bottom: 0.75rem;
+  }
+  p { color: var(--text-muted); font-size: 1rem; line-height: 1.65; margin-bottom: 1.1rem; }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.8rem 1.45rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-gold {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+    color: var(--green-deeper);
+    box-shadow: 0 8px 26px rgba(212, 175, 55, 0.3);
+  }
+  .btn-wa {
+    background: #25d366;
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.32);
+  }
+  .foot-links {
+    margin-top: 1.8rem;
+    padding-top: 1.15rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+  .foot-links a { color: var(--green-dark); font-weight: 600; text-decoration: none; }
+  .foot-links a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand-row">
+      <img src="logo.png" alt="SureVriksha Logo" width="36" height="36">
+      <span>SureVriksha Business Services</span>
+    </div>
+    <div class="check-circle" aria-hidden="true">✓</div>
+    <h1>Thank you!</h1>
+    <p>Your enquiry has been received. The SureVriksha Business Services team will call or WhatsApp you within one working day to confirm your documents and next steps.</p>
+    <p>Need it faster? Call us: <a href="tel:+919583425025" style="color:#0B6E3D;font-weight:700;text-decoration:none">+91 95834 25025</a></p>
+    <div class="actions">
+      <a class="btn btn-gold" href="tel:+919583425025">📞 Call +91 95834 25025</a>
+      <a class="btn btn-wa" href="https://wa.me/919583425025?text=Hello%20SureVriksha%20Business%20Services!%20I%20just%20submitted%20a%20registration%20enquiry." target="_blank" rel="noopener noreferrer">💬 Message on WhatsApp</a>
+    </div>
+    <div class="foot-links">
+      <a href="index.html">← Back to Registration Page</a> · <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </main>
+</body>
+</html>
